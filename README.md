@@ -1,1 +1,1 @@
-# my-y-third-project
+# my_third_project
